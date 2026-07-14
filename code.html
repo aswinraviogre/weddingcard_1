@@ -1,0 +1,381 @@
+<!DOCTYPE html><html lang="en" class="light" style=""><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;family=Hanken+Grotesk:wght@400;600&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-primary": "#a1c9ff",
+                      "warm-parchment": "#FBF8F3",
+                      "on-secondary-fixed": "#241a00",
+                      "inverse-surface": "#31302d",
+                      "primary": "#003d6d",
+                      "on-primary-container": "#a2caff",
+                      "deep-navy": "#2F3A45",
+                      "secondary-fixed-dim": "#e9c349",
+                      "surface-container": "#f0ede9",
+                      "surface-dim": "#dcdad5",
+                      "secondary-fixed": "#ffe088",
+                      "on-primary-fixed-variant": "#0d487c",
+                      "tertiary-fixed": "#d8e4f2",
+                      "surface-container-highest": "#e5e2dd",
+                      "on-secondary-fixed-variant": "#574500",
+                      "tertiary": "#323d48",
+                      "secondary-container": "#fed65b",
+                      "on-surface": "#1c1c19",
+                      "crystal-blue": "#215589",
+                      "primary-fixed": "#d2e4ff",
+                      "on-error": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "tertiary-container": "#495460",
+                      "outline": "#727780",
+                      "on-tertiary-container": "#bdc8d6",
+                      "surface": "#fcf9f4",
+                      "on-primary": "#ffffff",
+                      "primary-fixed-dim": "#a1c9ff",
+                      "on-tertiary-fixed": "#121d27",
+                      "surface-bright": "#fcf9f4",
+                      "surface-tint": "#2f6195",
+                      "inverse-on-surface": "#f3f0eb",
+                      "on-background": "#1c1c19",
+                      "gold-leaf": "#D4AF37",
+                      "surface-container-high": "#ebe8e3",
+                      "background": "#fcf9f4",
+                      "tertiary-fixed-dim": "#bcc8d6",
+                      "accent-rose": "#FB3570",
+                      "on-tertiary-fixed-variant": "#3d4853",
+                      "surface-container-low": "#f6f3ee",
+                      "on-secondary-container": "#745c00",
+                      "error-container": "#ffdad6",
+                      "primary-container": "#215589",
+                      "surface-variant": "#e5e2dd",
+                      "secondary": "#735c00",
+                      "outline-variant": "#c2c7d1",
+                      "on-surface-variant": "#42474f",
+                      "on-primary-fixed": "#001c37",
+                      "on-secondary": "#ffffff",
+                      "error": "#ba1a1a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "section-padding": "80px",
+                      "gutter": "24px",
+                      "unit": "8px",
+                      "margin-mobile": "20px",
+                      "container-max": "1140px"
+              },
+              "fontFamily": {
+                      "headline-md": [
+                              "EB Garamond"
+                      ],
+                      "label-caps": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-md": [
+                              "\"Source Sans 3\""
+                      ],
+                      "headline-sm": [
+                              "EB Garamond"
+                      ],
+                      "display-lg": [
+                              "EB Garamond"
+                      ],
+                      "display-lg-mobile": [
+                              "EB Garamond"
+                      ],
+                      "body-lg": [
+                              "\"Source Sans 3\""
+                      ]
+              },
+              "fontSize": {
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.2em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-sm": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "0.08em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "36px",
+                              {
+                                      "lineHeight": "44px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      }catch(_e){}</script><meta charset="utf-8"></head><body class="bg-warm-parchment text-deep-navy font-body-md antialiased overflow-x-hidden relative">
+<!-- Ambient Watercolor Background Elements -->
+<div class="fixed top-0 left-0 w-full h-full pointer-events-none z-0 overflow-hidden">
+<div class="absolute -top-40 -left-40 w-96 h-96 bg-crystal-blue/10 rounded-full blur-[100px] mix-blend-multiply"></div>
+<div class="absolute top-1/2 -right-40 w-96 h-96 bg-gold-leaf/5 rounded-full blur-[100px] mix-blend-multiply"></div>
+<div class="absolute -bottom-40 left-1/4 w-96 h-96 bg-crystal-blue/10 rounded-full blur-[100px] mix-blend-multiply"></div>
+</div>
+<!-- TopAppBar -->
+<header class="bg-surface/80 dark:bg-surface/80 backdrop-blur-md font-headline-sm text-headline-sm tracking-widest docked full-width top-0 border-b border-gold-leaf/30 flat no shadows fixed top-0 w-full z-50 flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto transition-all duration-300" id="main-nav">
+<div class="font-headline-md text-headline-md text-crystal-blue dark:text-inverse-primary italic">
+            V&amp;A Wedding
+        </div>
+<nav class="hidden md:flex space-x-8">
+<a href="#ceremony" class="text-crystal-blue font-bold border-b-2 border-gold-leaf pb-1 opacity-70 transition-all hover:text-gold-leaf transition-colors duration-300">Ceremony</a>
+<a href="#reception" class="text-on-surface-variant font-label-caps hover:text-gold-leaf transition-colors duration-300">Reception</a>
+<a href="#family" class="text-on-surface-variant font-label-caps hover:text-gold-leaf transition-colors duration-300">Family</a>
+<a href="#venue" class="text-on-surface-variant font-label-caps hover:text-gold-leaf transition-colors duration-300">Venue</a>
+</nav>
+<button class="hidden md:block bg-crystal-blue text-warm-parchment font-label-caps px-6 py-2 rounded hover:bg-gold-leaf transition-colors duration-300 uppercase tracking-widest shadow-sm">
+            RSVP
+        </button>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary p-2">
+
+</button>
+</header>
+<!-- Main Content -->
+<main class="relative z-10 pt-24 md:pt-32">
+<!-- Hero Section -->
+<section class="min-h-[80vh] flex flex-col items-center justify-center px-gutter text-center relative overflow-hidden" id="hero">
+<div class="absolute inset-0 z-0">
+  <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJpLtL_PLL5YbSslbQT6GUP6H00uDG5l6u6ioGci6kAiqd9XXvvVTTtKikfAFueGvViPyVy8tH8yIMVzFS6Er1K3M1xGjE0d-N0Eif92bEnGSFhEPZVWCiwJl__v74Zi_6V0PPFKiXmVMZK8vuCVhsBhNGhB7gviEH7VehG4tLUWPVYuDZ2HxFkp5YtTYc9HRApXbrxzv3nXcVx-ucYAUNwI0WejR4ruQ0BxPC1UG2IolQH8fBYZNIHdmL_3HPdeZD8e0" alt="Vishnu and Athulya" class="w-full h-full object-cover opacity-40">
+  <div class="absolute inset-0 bg-gradient-to-b from-warm-parchment/20 via-transparent to-warm-parchment"></div>
+</div>
+<div class="relative z-10 max-w-3xl mx-auto flex flex-col items-center opacity-0 transform translate-y-8 animate-fade-in-up" style="animation: fadeInUp 1.5s ease-out forwards;">
+<span class="font-label-caps text-gold-leaf mb-6 tracking-[0.3em] uppercase">Save the Date</span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-primary mb-4">Vishnu &amp; Athulya</h1>
+<div class="flex items-center space-x-4 my-8">
+<div class="h-[1px] w-12 bg-gold-leaf/50"></div>
+<span class="material-symbols-outlined text-gold-leaf text-opacity-70" data-icon="favorite">favorite</span>
+<div class="h-[1px] w-12 bg-gold-leaf/50"></div>
+</div>
+<p class="font-headline-md text-headline-md text-crystal-blue italic mb-8">
+                    20 August 2026
+                </p>
+<p class="font-body-lg text-body-lg text-tertiary-container max-w-md mx-auto">
+                    Together with their families, invite you to share in the joy of their marriage celebration.
+                </p>
+</div>
+</section>
+<!-- Floral Divider -->
+<div class="flex items-center justify-center w-full py-12 px-gutter opacity-80">
+<div class="w-1/4 h-[1px] bg-gold-leaf/40"></div>
+<div class="px-6 flex space-x-2">
+<span class="material-symbols-outlined text-crystal-blue text-2xl font-light" data-icon="local_florist">local_florist</span>
+<span class="material-symbols-outlined text-gold-leaf text-3xl font-light" data-icon="spa">spa</span>
+<span class="material-symbols-outlined text-crystal-blue text-2xl font-light" data-icon="local_florist">local_florist</span>
+</div>
+<div class="w-1/4 h-[1px] bg-gold-leaf/40"></div>
+</div>
+<!-- Details Bento Grid -->
+<section class="py-section-padding px-gutter max-w-container-max mx-auto" id="ceremony">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Ceremony Card (Large) -->
+<div class="md:col-span-7 bg-surface-container-low border border-gold-leaf/20 p-8 md:p-12 relative overflow-hidden group hover:border-gold-leaf/50 transition-colors duration-500">
+<div class="absolute -right-16 -top-16 w-64 h-64 bg-crystal-blue/5 rounded-full blur-[40px] group-hover:bg-crystal-blue/10 transition-all duration-700"></div>
+<span class="font-label-caps text-gold-leaf tracking-widest mb-4 block">The Wedding</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Ceremony</h2>
+<div class="space-y-6 font-body-md text-deep-navy relative z-10">
+<div class="flex items-start space-x-4">
+<span class="material-symbols-outlined text-crystal-blue mt-1" data-icon="calendar_today">calendar_today</span>
+<div>
+<p class="font-bold">Thursday, 20 August 2026</p>
+<p class="text-on-surface-variant">12:15 PM</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<span class="material-symbols-outlined text-crystal-blue mt-1" data-icon="location_on">location_on</span>
+<div>
+<p class="font-bold">Seethadhevi Temple</p>
+<p class="text-on-surface-variant">Pulpally, Wayanad</p>
+</div>
+</div>
+</div>
+<div class="mt-8 relative z-10">
+<a href="https://maps.app.goo.gl/6pUFeqRnhfVVskmc9" target="_blank" class="inline-flex items-center space-x-2 border border-gold-leaf text-crystal-blue px-6 py-3 hover:bg-gold-leaf/5 transition-colors duration-300 font-label-caps">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+<span class="">View on Google Maps</span>
+</a>
+</div>
+</div>
+<!-- Image Frame (Tall) -->
+<div class="md:col-span-5 border border-gold-leaf p-4 relative bg-warm-parchment"><div class="h-full w-full overflow-hidden rounded-xl">
+  <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuuhP7-HU3D6RY33z0fT-YLD-DlP-F7e4kxorzBR1b-ZnpXNmplmVgbsnWsLValwV1oRhYBLB9w2ypA-i_H_MiVJzgcc5xYnI5BTLey07XWdmf2CwL1iwFigXnBg4QYEs7VglIAfYUKwSRczLkVS0-gEPAQrX4Aak-M_03b-UdsPrlkTWL-ImXOVR1-4xlYARyOvFBiFNXCqrEKzTWn2dUm2FtaxGYpf3ru1uomrWUPX9WFAtLFmcGXfqXhSiclI3IYgk" alt="Vishnu and Athulya by the water" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105">
+</div></div>
+<!-- Reception Card (Wide) -->
+<div class="md:col-span-12 bg-white border border-gold-leaf/20 p-8 md:p-12 relative overflow-hidden mt-8 flex flex-col md:flex-row items-center justify-between" id="reception">
+<div class="md:w-1/2 mb-8 md:mb-0 relative z-10">
+<span class="font-label-caps text-gold-leaf tracking-widest mb-4 block">The Celebration</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Reception</h2>
+<div class="space-y-4 font-body-md text-deep-navy">
+<div class="flex items-start space-x-4">
+<span class="material-symbols-outlined text-crystal-blue mt-1" data-icon="schedule">schedule</span>
+<div>
+<p class="font-bold">12:00 PM Onwards</p>
+<p class="text-on-surface-variant">Following the ceremony</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<span class="material-symbols-outlined text-crystal-blue mt-1" data-icon="pin_drop">pin_drop</span>
+<div>
+<p class="font-bold">Marakavu St. Joseph Church Auditorium</p>
+<p class="text-on-surface-variant">Join us for a feast to celebrate our union.</p>
+</div>
+</div>
+</div>
+<div class="mt-8">
+  <a class="inline-flex items-center space-x-2 border border-gold-leaf text-crystal-blue px-6 py-3 hover:bg-gold-leaf/5 transition-colors duration-300 font-label-caps" href="https://maps.app.goo.gl/wV7bM5QJH2t2vaqx6" target="_blank">
+    <span class="material-symbols-outlined" data-icon="map">map</span>
+    <span class="">View on Google Maps</span>
+  </a>
+</div></div>
+<div class="md:w-5/12 border border-gold-leaf p-2 bg-warm-parchment w-full"><div class="h-64 w-full overflow-hidden rounded-xl bg-crystal-blue/5 flex items-center justify-center"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9lMeadF5V3R_KsXlhNOjzNC_PPiYAt6e0gGcxYNH-yuLeUoN34wfaYWpI1PKLp6pnCUrpncdi3zwErnj98vvH5gVlckqlnFPApcTjq9N52ehdBwUSYaYnQHaz7U7QN66bNXNWt3d5t22npH4teqfLO99SNfq9_GunURH0RZ_FOFZYYP3f5KZxmfSFxQzCBMDgXOSRTARPsltm7bM2TLI44Un5lh7XpsUr5hNNWxYLcm7vDaZDuQNDag19mz66HwiGvKNkSCwC0NoVQao" alt="Vishnu and Athulya" class="w-full h-full object-cover"></div></div>
+</div>
+</div>
+</section>
+<!-- Families Section -->
+<section class="py-section-padding px-gutter bg-surface-container-low relative" id="family">
+<div class="max-w-4xl mx-auto text-center">
+<h2 class="font-headline-sm text-headline-sm text-primary mb-12">With Blessings From Our Parents</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="space-y-4">
+<span class="font-label-caps text-gold-leaf tracking-widest">Groom's Parents</span>
+<p class="font-headline-md text-headline-md text-crystal-blue italic">Baiju &amp; Sunitha</p>
+</div>
+<div class="space-y-4">
+<span class="font-label-caps text-gold-leaf tracking-widest">Bride's Parents</span>
+<p class="font-headline-md text-headline-md text-crystal-blue italic">Ravi &amp; Sheela</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Closing & Contact -->
+<section class="py-section-padding px-gutter max-w-3xl mx-auto text-center relative" id="contact">
+<div class="absolute inset-0 floral-bg pointer-events-none opacity-50"></div>
+<div class="relative z-10 bg-warm-parchment/80 backdrop-blur-sm border border-gold-leaf/20 p-12">
+<p class="font-headline-sm text-headline-sm text-primary mb-12 italic leading-relaxed">
+                     "Your presence and blessings will make our day truly special."
+                 </p>
+<div class="flex flex-col md:flex-row justify-center items-center space-y-6 md:space-y-0 md:space-x-12">
+<div class="flex items-center space-x-3">
+<span class="material-symbols-outlined text-gold-leaf" data-icon="phone">phone</span>
+<div class="text-left">
+<p class="font-label-caps text-on-surface-variant">Baiju&nbsp;</p>
+<p class="font-body-md text-deep-navy font-bold">9020205149</p>
+</div>
+</div>
+<div class="flex items-center space-x-3">
+<span class="material-symbols-outlined text-gold-leaf" data-icon="phone_iphone">phone_iphone</span>
+<div class="text-left">
+<p class="font-label-caps text-on-surface-variant">Vishnu&nbsp;</p>
+<p class="font-body-md text-deep-navy font-bold">8291361003</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<section class="py-section-padding px-gutter max-w-container-max mx-auto" id="gallery">
+  <div class="text-center mb-12">
+    <span class="font-label-caps text-gold-leaf tracking-widest mb-4 block uppercase">Our Story</span>
+    <h2 class="font-headline-md text-headline-md text-primary">Cherished Memories</h2>
+    <div class="flex items-center justify-center space-x-4 mt-6">
+      <div class="h-[1px] w-12 bg-gold-leaf/30"></div>
+      <span class="material-symbols-outlined text-gold-leaf opacity-50" data-icon="auto_awesome">auto_awesome</span>
+      <div class="h-[1px] w-12 bg-gold-leaf/30"></div>
+    </div>
+  </div>
+  <div class="max-w-4xl mx-auto">
+    <div class="border border-gold-leaf p-4 bg-warm-parchment shadow-sm">
+      <div class="overflow-hidden rounded-xl">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUA3sKcg9NzFQLe2xEP8xOPQujHobGSyTMySlrA3CGhGJu2Q-8IMgCW12zV24t2MgcSjSocZvH3vF4MyycWixM1LhbRHJwE7_D40oHdzphqK77tLI1S3ebS6IFMQWq3xf2QWn1mGPQ5v2vRaMVPXJzWVd-GP_SVBo4SoFJUZAwE7KBbaegpZsZnydjS1Rz7jw0YH_OwIEv2v82yEHzzC122WEGwo_ZgOuz_p7aFl_M5CAYUnMoQFAQP15_LUwag5fjAy6sra1A56CrQUo" alt="Vishnu and Athulya Special Moment" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105">
+      </div>
+    </div>
+  </div>
+</section><footer class="bg-surface-container dark:bg-inverse-surface text-primary dark:text-inverse-primary font-body-md text-body-md full-width bg-surface-container-high dark:bg-surface-dim flat no shadows Standard link transition w-full py-section-padding px-gutter flex flex-col items-center space-y-unit text-center relative z-10 border-t border-gold-leaf/20 mt-12">
+<div class="font-headline-sm text-headline-sm text-deep-navy mb-6 italic">
+            With Love, Vishnu &amp; Athulya
+        </div>
+<div class="flex space-x-6">
+
+
+
+</div>
+</footer>
+<style>
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+<script>
+        // Simple scroll effect for TopAppBar
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('main-nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-md');
+                nav.classList.remove('py-4');
+                nav.classList.add('py-2');
+            } else {
+                nav.classList.remove('shadow-md');
+                nav.classList.remove('py-2');
+                nav.classList.add('py-4');
+            }
+        });
+    </script>
+
+
+
+</body></html>
